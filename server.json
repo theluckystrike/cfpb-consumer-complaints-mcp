@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/cfpb-consumer-complaints-mcp",
   "title": "CFPB Consumer Complaints MCP",
   "description": "Live CFPB consumer financial complaints, company profiles, trends, and product/state analytics.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/cfpb-consumer-complaints-mcp",
     "source": "github"
