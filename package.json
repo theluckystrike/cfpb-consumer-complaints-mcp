@@ -1,0 +1,54 @@
+{
+  "name": "cfpb-consumer-complaints-mcp",
+  "version": "1.0.0",
+  "description": "Live CFPB Consumer Complaint Database API over MCP for searching financial complaints, company profiles, aggregate complaint trends, complaint records by ID, and product/state filtering.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/cfpb-consumer-complaints-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/cfpb-consumer-complaints-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/cfpb-consumer-complaints-mcp/",
+  "bin": {
+    "cfpb-consumer-complaints-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "cfpb",
+    "consumer-complaints",
+    "compliance",
+    "banking",
+    "fintech",
+    "regulatory",
+    "cloudflare-workers"
+  ]
+}
